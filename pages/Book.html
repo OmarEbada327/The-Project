@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- لون شريط المتصفح في الموبايل -->
+    <title>المتحف المصري - حجز التذاكر</title>
+    <!-- أيقونة الموقع (Favicon) -->
+    <link rel="icon" href="../assets/image/logo3.png" type="image/png">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <!-- Font Awesome for Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- طبقة الانتقال بين الصفحات -->
+    <div class="page-transition"></div>
+
+    <!-- الهيدر (رأس الصفحة) -->
+    <nav class="header">
+        <a href="../Home.html" class="logo">
+            <img src="../assets/image/logo3.png" alt="Egyptian Museum Logo">
+            <span class="logoName">Egyptian Museum</span>
+        </a>
+        <!-- زر القائمة للموبايل -->
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="navigation-menu">
+            <ul class="nav-items">
+                <li class="Home"><a href="../Home.html">الصفحة الرئيسية</a></li>
+                <li class="Exhibt"><a href="./Exhibt.html">المعرض</a></li>
+                <li class="Contact"><a href="./Contact.html">اتصل بنا</a></li>
+                <li class="mobile-only"><a href="./Book.html" class="cta-button book-button">احجز</a></li>
+            </ul>
+        </div>
+        <div class="header-actions">
+            <a href="./Book.html" class="cta-button book-button">احجز</a>
+        </div>
+    </nav>
+
+    <!-- قسم نموذج الحجز -->
+    <div class="booking-section">
+        <div class="museum-card">
+
+            <!-- جانب تفاصيل الزيارة -->
+            <div class="visit-details">
+
+                <div class="date-of-open">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>أيام العمل</h3>
+                    <p>مفتوح يومياً</p>
+                </div>
+
+                <div class="date-of-open">
+                    <i class="fas fa-clock"></i>
+                    <h3>ساعات العمل</h3>
+                    <p>9:00 صباحاً — 5:00 مساءً</p>
+                </div>
+
+                <div class="date-of-open">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>الموقع</h3>
+                    <p>ميدان التحرير، القاهرة</p>
+                </div>
+
+                <div class="notice-box">
+                    <p class="notice-title">ملاحظة هامة</p>
+                    <p class="notice-text">التصوير الفوتوغرافي يتطلب تصريحاً منفصلاً يمكن شراؤه من شباك التذاكر</p>
+                </div>
+            </div>
+
+            <!-- جانب نموذج الحجز -->
+            <div class="booking-container">
+                <h2>حجز تذكرة زيارة</h2>
+                <form id="bookingForm" novalidate>
+                    <!-- المعلومات الشخصية -->
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل</label>
+                        <input type="text" id="name" name="name" placeholder="أدخل اسمك" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">البريد الإلكتروني</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                    </div>
+
+                    <!-- التاريخ والوقت -->
+                    <div class="form-row">
+                        <div class="form-group form-col">
+                            <label for="date">تاريخ الزيارة</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group form-col">
+                            <label for="time">وقت الزيارة</label>
+                            <select id="time" name="time" required>
+                                <option value="" disabled selected>اختر الوقت</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- الجنسية والتذاكر -->
+                    <div class="form-group">
+                        <label for="nationality">الجنسية</label>
+                        <select id="nationality" name="nationality">
+                            <option value="" disabled selected>اختر الجنسية</option>
+                            <option value="tourist">سائح (أجنبي)</option>
+                            <option value="egyptian">مصري</option>
+                        </select>
+                    </div>
+
+                    <div id="ticketContainer">
+                        <!-- سيتم إضافة التذاكر هنا بواسطة الجافاسكريبت -->
+                    </div>
+
+                    <!-- الملخص -->
+                    <div id="summaryBox" class="summary-box">
+                        الإجمالي: <span id="totalPrice">0</span> جنيه
+                    </div>
+
+                    <!-- قسم طريقة الدفع -->
+                    <div class="form-group payment-section">
+                        <label>طريقة الدفع</label>
+                        <div class="payment-options">
+                            <label class="payment-label">
+                                <input type="radio" name="paymentMethod" value="card" id="payCard">
+                                <div class="payment-content">
+                                    <i class="fas fa-credit-card"></i>
+                                    <span>بطاقة ائتمان</span>
+                                </div>
+                            </label>
+                            <label class="payment-label">
+                                <input type="radio" name="paymentMethod" value="cash" id="payCash" checked>
+                                <div class="payment-content">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                    <span>دفع عند الوصول</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- تفاصيل البطاقة الائتمانية (مخفية افتراضياً) -->
+                    <div id="cardDetails">
+                        <div class="form-group">
+                            <label for="cardNumber">رقم البطاقة</label>
+                            <div class="card-input-wrapper">
+                                <input type="text" id="cardNumber" placeholder="0000 0000 0000 0000" maxlength="19">
+                                <div class="card-icons">
+                                    <i class="fab fa-cc-visa"></i>
+                                    <i class="fab fa-cc-mastercard"></i>
+                                    <i class="fab fa-cc-amex"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group form-col">
+                                <label for="cardExpiry">تاريخ الانتهاء</label>
+                                <input type="text" id="cardExpiry" placeholder="MM/YY" maxlength="5">
+                            </div>
+                            <div class="form-group form-col">
+                                <label for="cardCvv">رمز الأمان (CVV)</label>
+                                <input type="text" id="cardCvv" placeholder="123" maxlength="3">
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="ticket-btn">تأكيد الحجز</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- التذييل (الفوتر) -->
+    <footer class="footer">
+        <p class="footer-text">&copy; المتحف المصري. جميع الحقوق محفوظة</p>
+    </footer>
+
+    <!-- نافذة التنبيه المخصصة -->
+    <div id="customAlert" class="modal-overlay">
+        <div class="modal-content">
+            <i id="alertIcon" class="fas fa-check-circle modal-icon"></i>
+            <h3 id="alertTitle" class="modal-title">تم بنجاح</h3>
+            <p id="alertMessage" class="modal-message">تم تسجيل حجزك بنجاح.</p>
+            <button onclick="document.getElementById('customAlert').classList.remove('visible')"
+                class="cta-button book-button">حسناً</button>
+        </div>
+    </div>
+
+    <script src="../assets/js/Book.js"></script>
+    <script src="../assets/js/Card.js"></script>
+    <script src="./../assets/js/load.js"></script>
+    <script src="./../assets/js/Layout.js"></script>
+</body>
+
+</html>

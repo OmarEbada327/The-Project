@@ -1,0 +1,192 @@
+/*
+ * Main.css يحتوي هذا الملف على التنسيقات الأساسية والعامة للموقع
+ * يحتوي هذا الملف على التنسيقات الأساسية والعامة للموقع
+ * مثل الخطوط، الألوان الأساسية، وإعدادات الصفحة
+ */
+
+/* استيراد خطوط جوجل لإعطاء طابع أثري وكلاسيكي */
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Reem+Kufi:wght@400;500;600;700&display=swap");
+
+/* تصفير الإعدادات الافتراضية للمتصفح */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* تعريف حركة الظهور للأعلى */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* إعدادات جسم الصفحة */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #2b2c2f; /* لون الخلفية الداكن للموقع بالكامل */
+  font-family: "Cinzel", "Reem Kufi", serif;
+  scroll-behavior: smooth;
+}
+
+/* توحيد الخطوط لعناصر الإدخال والأزرار */
+input,
+select,
+textarea,
+button {
+  font-family: inherit;
+}
+
+/* --- تنسيقات الهيدر --- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 20px 40px;
+  background-color: #343538; /* لون خلفية الهيدر */
+  /* حدود سفلية متدرجة اللون */
+  border-bottom-width: 3px;
+  border-bottom-style: solid;
+  border-image: linear-gradient(to right, #8c6e36, #f2d898, #c5a059) 1;
+}
+
+/* تنسيق الشعار */
+.logo {
+  display: flex; /* محاذاة الصورة والنص بجانب بعضهما */
+  align-items: center;
+  gap: 15px; /* مسافة بين الصورة والنص */
+  text-decoration: none;
+  margin: 0;
+}
+
+.logo img {
+  height: 80px; /* حجم صورة الشعار */
+  width: auto;
+}
+
+.logoName {
+  font-family: "Cinzel", "Reem Kufi", serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  /* تأثير النص المتدرج */
+  background: linear-gradient(45deg, #8c6e36, #f2d898, #c5a059);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* --- قائمة التنقل --- */
+.nav-items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+}
+
+.nav-items li {
+  list-style: none;
+}
+
+/* روابط التنقل */
+.nav-items li a {
+  text-decoration: none;
+  color: #dcc27f; /* اللون الذهبي الفاتح */
+  padding: 15px 20px;
+  display: block;
+  font-weight: bold;
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+/* تأثير التحويم على الروابط */
+.nav-items li a:hover {
+  color: #c4ac6e;
+
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* --- الأزرار --- */
+.cta-button {
+  display: inline-block;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin-left: 15px;
+}
+
+/* زر الحجز */
+.book-button {
+  background: linear-gradient(
+    to right,
+    #8c6e36,
+    #f2d898,
+    #c5a059
+  ); /* خلفية متدرجة ذهبية */
+  color: #1f2f57; /* لون النص أزرق داكن للتباين */
+  background-size: 200% 100%;
+  transition: background-position 0.4s ease, transform 0.2s ease;
+}
+
+/* تأثير التحويم على زر الحجز */
+.book-button:hover {
+  background-position: -100% 0; /* تحريك التدرج اللوني */
+  transform: translateY(-2px); /* رفع الزر قليلاً */
+}
+
+/* --- التذييل --- */
+.footer {
+  background-color: #343538;
+  padding: 20px 40px;
+  text-align: center;
+  border-top-width: 3px;
+  border-top-style: solid;
+  border-image: linear-gradient(to right, #8c6e36, #f2d898, #c5a059) 1;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  animation: fadeInUp 1s ease-out 1.5s both;
+}
+
+.footer-text {
+  background: linear-gradient(45deg, #8c6e36, #f2d898, #c5a059);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-size: 1rem;
+}
+
+/* --- طبقة الانتقال بين الصفحات --- */
+.page-transition {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #2b2c2f; /* يطابق لون خلفية الصفحة */
+  z-index: 9999;
+  opacity: 1;
+  pointer-events: none;
+  transition: opacity 0.4s ease-out;
+}
+
+/* إخفاء الطبقة عند تحميل الصفحة */
+body.loaded .page-transition {
+  opacity: 0;
+}

@@ -1,0 +1,189 @@
+/* تعريف حركة الظهور للأعلى */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* تنسيق قسم المعرض */
+.exhibit-section {
+  padding: 80px 0;
+  min-height: 80vh;
+  animation: fadeInUp 1s ease-out 0.3s both;
+}
+
+/* شبكة عرض الصور */
+.exhibit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 20px 0;
+}
+
+/* تنسيق بطاقة المعرض */
+.exhibit-card {
+  background-color: #343538;
+  border: 1px solid #8c6e36;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.4s ease-out, box-shadow 0.4s ease-out;
+  display: flex;
+  flex-direction: column;
+}
+
+/* تأثير التحويم على البطاقة */
+.exhibit-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* حاوية الصورة */
+.exhibit-image {
+  width: 100%;
+  height: 250px;
+  background-color: #1f1f1f; /* لون احتياطي */
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.exhibit-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* محتوى البطاقة (النص) */
+.exhibit-content {
+  padding: 25px;
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* عنوان القطعة الأثرية */
+.exhibit-title {
+  background: linear-gradient(45deg, #8c6e36, #f2d898, #c5a059);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-family: "Cinzel", "Reem Kufi", serif;
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+/* وصف القطعة الأثرية */
+.exhibit-desc {
+  color: #aaa;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* طبقة التراكب عند التحويم على الصورة */
+.exhibit-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+
+.exhibit-overlay:active {
+  transform: scale(0.95);
+  transition: transform 0.1s ease;
+}
+
+.exhibit-card:hover .exhibit-overlay {
+  opacity: 1;
+}
+
+/* أيقونة التكبير */
+.view-icon {
+  color: #f2d898;
+  font-size: 3rem;
+  transform: scale(0.8);
+  transition: transform 0.3s ease;
+}
+
+.exhibit-card:hover .view-icon {
+  transform: scale(1);
+}
+
+.about-text {
+  font-family: "Cinzel", "Reem Kufi", serif;
+  font-weight: 700;
+  background: linear-gradient(45deg, #8c6e36, #f2d898, #c5a059);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* --- تنسيقات نافذة العرض المكبر --- */
+.lightbox {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  cursor: pointer;
+}
+
+.lightbox.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* زر الإغلاق */
+.lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 10001;
+}
+
+/* محتوى النافذة (الصورة المكبرة) */
+.lightbox-content {
+  max-width: 90%;
+  max-height: 90%;
+  border: 2px solid #8c6e36;
+  border-radius: 5px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  transform: scale(0.8);
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  cursor: default;
+}
+
+.lightbox.active .lightbox-content {
+  transform: scale(1);
+}

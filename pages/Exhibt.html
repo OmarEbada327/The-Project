@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- لون شريط المتصفح في الموبايل -->
+    <!-- عنوان الموقع -->
+    <title>المتحف المصري - المعرض</title>
+    <!-- أيقونة الموقع (Favicon) -->
+    <link rel="icon" href="../assets/image/logo3.png" type="image/png">
+    <!-- ربط ملف CSS لتنسيق الصفحة -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <!-- Font Awesome for Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- طبقة الانتقال بين الصفحات -->
+    <div class="page-transition"></div>
+
+    <!-- رأس صفحة الويب التي تحتوي على الشعار وعناصر التنقل -->
+    <nav class="header">
+        <!-- شعار الموقع -->
+        <a href="../Home.html" class="logo">
+            <img src="../assets/image/logo3.png" alt="Egyptian Museum Logo">
+            <span class="logoName">Egyptian Museum</span>
+        </a>
+        <!-- زر القائمة للموبايل -->
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <!-- عناصر التنقل الرئيسية -->
+        <div class="navigation-menu">
+            <ul class="nav-items">
+                <li class="Home"><a href="../Home.html">الصفحة الرئيسية</a></li>
+                <li class="Exhibt"><a href="./Exhibt.html">المعرض</a></li>
+                <li class="Contact"><a href="./Contact.html">اتصل بنا</a></li>
+                <li class="mobile-only"><a href="./Book.html" class="cta-button book-button">احجز</a></li>
+            </ul>
+        </div>
+        <!-- زر الحجز  -->
+        <div class="header-actions">
+            <a href="./Book.html" class="cta-button book-button">احجز</a>
+        </div>
+    </nav>
+
+    <main class="exhibit-main">
+        <section class="exhibit-section">
+            <div class="container">
+                <h2 class="section-title">المعروضات الأثرية</h2>
+                <p class="about-text">استكشف مجموعة نادرة من القطع الأثرية التي تروي تاريخ مصر القديمة عبر العصور.</p>
+
+                <div class="exhibit-grid">
+                    <!-- البطاقة 1 -->
+                    <div class="exhibit-card">
+                        <!-- استبدل الرابط بمسار الصورة الفعلي -->
+                        <div class="exhibit-image">
+                            <img src="../assets/image/قناع بسوسنس الأول.jpeg" alt="قناع بسوسنس الأول" loading="lazy">
+                            <div class="exhibit-overlay">
+                                <i class="fas fa-search-plus view-icon"></i>
+                            </div>
+                        </div>
+                        <div class="exhibit-content">
+                            <h3 class="exhibit-title">قناع بسوسنس الأول</h3>
+                            <p class="exhibit-desc">القناع الذهبي للملك بسوسنس الأول من كنوز تانيس، والذي يُعرف بالفرعون
+                                الفضي لروعة تابوته الفضي.</p>
+                        </div>
+                    </div>
+
+                    <!-- البطاقة 2 -->
+                    <div class="exhibit-card">
+                        <div class="exhibit-image">
+                            <img src="../assets/image/تمثال خفرع.jpeg" alt="تمثال خفرع" loading="lazy">
+                            <div class="exhibit-overlay">
+                                <i class="fas fa-search-plus view-icon"></i>
+                            </div>
+                        </div>
+                        <div class="exhibit-content">
+                            <h3 class="exhibit-title">تمثال خفرع</h3>
+                            <p class="exhibit-desc">تمثال مهيب من حجر الديوريت للملك خفرع، باني الهرم الثاني، يظهره تحت
+                                حماية المعبود حورس.</p>
+                        </div>
+                    </div>
+
+                    <!-- البطاقة 3 -->
+                    <div class="exhibit-card">
+                        <div class="exhibit-image">
+                            <img src="../assets/image/صلاية نعرمر.jpg" alt="صلاية نعرمر" loading="lazy">
+                            <div class="exhibit-overlay">
+                                <i class="fas fa-search-plus view-icon"></i>
+                            </div>
+                        </div>
+                        <div class="exhibit-content">
+                            <h3 class="exhibit-title">صلاية نعرمر</h3>
+                            <p class="exhibit-desc">تعتبر الوثيقة التاريخية الأولى لتوحيد مصر العليا والسفلى، وتعود لعصر
+                                الأسرة الأولى.</p>
+                        </div>
+                    </div>
+
+                    <!-- البطاقة 4 -->
+                    <div class="exhibit-card">
+                        <div class="exhibit-image">
+                            <img src="../assets/image/الكاتب الجالس.jpg" alt="الكاتب الجالس" loading="lazy">
+                            <div class="exhibit-overlay">
+                                <i class="fas fa-search-plus view-icon"></i>
+                            </div>
+                        </div>
+                        <div class="exhibit-content">
+                            <h3 class="exhibit-title">الكاتب الجالس</h3>
+                            <p class="exhibit-desc">من أشهر التماثيل المصرية التي تظهر دقة النحت والواقعية، ويمثل أهمية
+                                الكتابة في مصر القديمة.</p>
+                        </div>
+                    </div>
+
+                    <!-- البطاقة 5 -->
+                    <div class="exhibit-card">
+                        <div class="exhibit-image">
+                            <img src="../assets/image/تمثال إخناتون.jpg" alt="تمثال إخناتون" loading="lazy">
+                            <div class="exhibit-overlay">
+                                <i class="fas fa-search-plus view-icon"></i>
+                            </div>
+                        </div>
+                        <div class="exhibit-content">
+                            <h3 class="exhibit-title">تمثال إخناتون</h3>
+                            <p class="exhibit-desc">تمثال ضخم يصور الملك إخناتون بأسلوب فن العمارنة الفريد، بملامح وجهه
+                                المميزة وهيئته التي تختلف عن الملوك السابقين.</p>
+                        </div>
+                    </div>
+
+                    <!-- البطاقة 6 -->
+                    <div class="exhibit-card">
+                        <div class="exhibit-image">
+                            <img src="../assets/image/ثالوث الملك منقرع.jpg" alt="ثالوث الملك منقرع" loading="lazy">
+                            <div class="exhibit-overlay">
+                                <i class="fas fa-search-plus view-icon"></i>
+                            </div>
+                        </div>
+                        <div class="exhibit-content">
+                            <h3 class="exhibit-title">ثالوث الملك منقرع</h3>
+                            <p class="exhibit-desc">تحفة فنية من الشست الرمادي، تصور الملك منقرع يتوسط المعبودة حتحور
+                                وسيدة تمثل أحد أقاليم مصر.</p>
+                        </div>
+                    </div>
+
+                    <!-- البطاقة 7 -->
+                    <div class="exhibit-card">
+                        <div class="exhibit-image">
+                            <img src="../assets/image/وزات ميدوم.jpg" alt="وزات ميدوم" loading="lazy">
+                            <div class="exhibit-overlay">
+                                <i class="fas fa-search-plus view-icon"></i>
+                            </div>
+                        </div>
+                        <div class="exhibit-content">
+                            <h3 class="exhibit-title">وزات ميدوم</h3>
+                            <p class="exhibit-desc">جدارية ملونة ببراعة فائقة من الدولة القديمة، تُظهر ست وزات بألوان
+                                طبيعية دقيقة وتفاصيل مذهلة.</p>
+                        </div>
+                    </div>
+
+                    <!-- البطاقة 8 -->
+                    <div class="exhibit-card">
+                        <div class="exhibit-image">
+                            <img src="../assets/image/تمثال رمسيس الثاني.jpeg" alt="تمثال رمسيس الثاني" loading="lazy">
+                            <div class="exhibit-overlay">
+                                <i class="fas fa-search-plus view-icon"></i>
+                            </div>
+                        </div>
+                        <div class="exhibit-content">
+                            <h3 class="exhibit-title">تمثال رمسيس الثاني</h3>
+                            <p class="exhibit-desc">تمثال رائع للملك رمسيس الثاني، يظهر دقة النحت في الجرانيت وتفاصيل
+                                الوجه الملكية المميزة.</p>
+                        </div>
+                    </div>
+
+                    <!-- البطاقة 9 -->
+                    <div class="exhibit-card">
+                        <div class="exhibit-image">
+                            <img src="../assets/image/القزم سنب وعائلته.jpg" alt="القزم سنب وعائلته" loading="lazy">
+                            <div class="exhibit-overlay">
+                                <i class="fas fa-search-plus view-icon"></i>
+                            </div>
+                        </div>
+                        <div class="exhibit-content">
+                            <h3 class="exhibit-title">القزم سنب وعائلته</h3>
+                            <p class="exhibit-desc">تمثال عائلي فريد من الحجر الجيري الملون، يصور القزم سنب وزوجته
+                                وأطفاله في تكوين فني متناسق وجميل.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer-text">&copy; المتحف المصري. جميع الحقوق محفوظة</p>
+    </footer>
+
+    <!-- نافذة عرض الصور المكبرة (Lightbox) -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" class="lightbox-content" src="" alt="Full Exhibit Image">
+    </div>
+
+    <script src="./../assets/js/box.js"> </script>
+    <script src="./../assets/js/load.js"> </script>
+    <script src="./../assets/js/Layout.js"></script>
+
+</body>
+
+</html>

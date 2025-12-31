@@ -1,0 +1,180 @@
+/* --- قسم الواجهة الرئيسية --- */
+
+/* تعريف حركة الظهور التدريجي للواجهة (Fade In) */
+@keyframes fadeInHero {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* تعريف حركة الظهور مع التحرك للأعلى (Fade In Up) */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* تنسيق حاوية الواجهة الرئيسية */
+.hero {
+  height: 80vh;
+  /* خلفية متدرجة مع صورة الخلفية */
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("./../image/homeImage.jpg");
+  background-color: #1f1f1f; /* لون احتياطي في حال عدم تحميل الصورة */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  position: relative;
+  margin-top: -3px; /* إصلاح الفجوة الصغيرة أسفل الهيدر */
+  border-bottom-width: 3px;
+  border-bottom-style: solid;
+  border-image: linear-gradient(to right, #8c6e36, #f2d898, #c5a059) 1;
+  animation: fadeInHero 1.2s ease-out;
+}
+
+/* تنسيق العنوان الرئيسي في الواجهة */
+.hero-content h1 {
+  font-family: "Cinzel", "Reem Kufi", serif;
+  font-size: 3.5rem;
+  background: linear-gradient(45deg, #8c6e36, #f2d898, #c5a059);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 20px;
+}
+
+/* تنسيق النص الوصفي تحت العنوان */
+.hero-content p {
+  font-size: 1.4rem;
+  margin-bottom: 30px;
+  color: #aaa;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* تنسيق زر الواجهة */
+.hero-btn {
+  font-size: 1.2rem;
+  padding: 15px 50px;
+  margin: 0;
+}
+
+/* --- تنسيقات عامة للأقسام --- */
+
+/* حاوية المحتوى لضبط العرض والهوامش */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 80px 0;
+}
+
+/* تنسيق عناوين الأقسام */
+h2.section-title {
+  font-family: "Cinzel", "Reem Kufi", serif;
+  background: linear-gradient(45deg, #8c6e36, #f2d898, #c5a059);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+/* الخط الزخرفي أسفل عنوان القسم */
+h2.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: #8c6e36;
+  margin: 15px auto 0;
+}
+
+/* --- قسم "عن المتحف" --- */
+.about-section {
+  background-color: #2b2c2f;
+  text-align: center;
+  /* تطبيق انيميشن الظهور عند التمرير */
+  animation: fadeInUp 1s ease-out 0.5s both;
+}
+
+/* تنسيق نص "عن المتحف" */
+.about-text {
+  color: #aaa;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* --- قسم "أبرز المعروضات" --- */
+.highlights-section {
+  background-color: #343538;
+  animation: fadeInUp 1s ease-out 1s both;
+}
+
+/* شبكة عرض البطاقات */
+.highlights-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* تنسيق بطاقة العرض */
+.highlight-card {
+  background: #2b2c2f;
+  border: 1px solid #8c6e36;
+  border-radius: 10px;
+  padding: 30px;
+  width: 300px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* تأثير التحويم على البطاقة */
+.highlight-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* أيقونة البطاقة */
+.card-icon {
+  font-size: 3rem;
+  color: #f2d898;
+  margin-bottom: 20px;
+}
+
+/* عنوان البطاقة */
+.highlight-card h3 {
+  background: linear-gradient(45deg, #8c6e36, #f2d898, #c5a059);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.highlight-card p {
+  color: #aaa;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}

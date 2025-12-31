@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- لون شريط المتصفح في الموبايل --> 
+    <!-- عنوان الموقع -->
+    <title>المتحف المصري - اتصل بنا</title>
+    <!-- أيقونة الموقع (Favicon) -->
+    <link rel="icon" href="../assets/image/logo3.png" type="image/png">
+    <!-- ربط ملف CSS لتنسيق الصفحة -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <!-- Font Awesome for Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- طبقة الانتقال بين الصفحات -->
+    <div class="page-transition"></div>
+
+    <!-- رأس صفحة الويب التي تحتوي على الشعار وعناصر التنقل -->
+    <nav class="header">
+        <!-- شعار الموقع -->
+        <a href="../Home.html" class="logo">
+            <img src="../assets/image/logo3.png" alt="Egyptian Museum Logo">
+            <span class="logoName">Egyptian Museum</span>
+        </a>
+        <!-- زر القائمة للموبايل -->
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <!-- عناصر التنقل الرئيسية -->
+        <div class="navigation-menu">
+            <ul class="nav-items">
+                <li class="Home"><a href="../Home.html">الصفحة الرئيسية</a></li>
+                <li class="Exhibt"><a href="./Exhibt.html">المعرض</a></li>
+                <li class="Contact"><a href="./Contact.html">اتصل بنا</a></li>
+                <li class="mobile-only"><a href="./Book.html" class="cta-button book-button">احجز</a></li>
+            </ul>
+        </div>
+        <!-- زر الحجز  -->
+        <div class="header-actions">
+            <a href="./Book.html" class="cta-button book-button">احجز</a>
+        </div>
+    </nav>
+
+    <main class="contact-main">
+        <section class="contact-section">
+            <div class="container">
+                <h2 class="section-title">تواصل معنا</h2>
+                <div class="contact-wrapper">
+                    <!-- معلومات الاتصال -->
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>العنوان</h3>
+                            <p>ميدان التحرير، القاهرة، مصر</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <h3>الهاتف</h3>
+                            <p>+20 2 1234 5678</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <h3>البريد الإلكتروني</h3>
+                            <p>info@egyptianmuseum.gov.eg</p>
+                        </div>
+                    </div>
+
+                    <!-- نموذج الاتصال -->
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contactForm" novalidate>
+                            <div class="form-group">
+                                <label for="name">الاسم</label>
+                                <input type="text" id="name" name="name" placeholder="أدخل اسمك" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني</label>
+                                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">الرسالة</label>
+                                <textarea id="message" name="message" rows="5" placeholder="اكتب رسالتك هنا..."
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="cta-button book-button">إرسال
+                                الرسالة</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer-text">&copy; المتحف المصري. جميع الحقوق محفوظة</p>
+    </footer>
+
+    <!-- نافذة التنبيه المخصصة -->
+    <div id="customAlert" class="modal-overlay">
+        <div class="modal-content">
+            <i id="alertIcon" class="fas fa-check-circle modal-icon"></i>
+            <h3 id="alertTitle" class="modal-title">تم بنجاح</h3>
+            <p id="alertMessage" class="modal-message">تم إرسال رسالتك بنجاح.</p>
+            <button onclick="document.getElementById('customAlert').classList.remove('visible')"
+                class="cta-button book-button">حسناً</button>
+        </div>
+    </div>
+
+    <script src="../assets/js/Contact.js"></script>
+    <script src="./../assets/js/load.js"></script>
+    <script src="./../assets/js/Layout.js"></script>
+</body>
+
+</html>
